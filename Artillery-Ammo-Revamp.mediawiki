@@ -1,0 +1,79 @@
+<!--== Problem ==
+ALiVE uses string parsing to match each artillery ammo to an ordnance type <ref>https://github.com/ALiVEOS/ALiVE.OS/blob/master/addons/x_lib/functions/config/fnc_getArtyRounds.sq</ref>. Ammo that cannot be matched will not up in the combat support tablet.
+
+Thus, modded artillery assets like RHS cannot always be used. But, have you ever wondered why the ammo of CAS assets from RHS and others can be detected by ALiVE?-->
+
+== Goal ==
+This project aims to allow for better mod support of artillery assets in ALiVE: specifically how ammo is retrieved. This project will use [https://community.bistudio.com/wiki/getArtilleryAmmo getArtilleryAmmo] and get rid of the strict ordnance type mapping <ref>https://github.com/ALiVEOS/ALiVE.OS/blob/master/addons/x_lib/functions/config/fnc_getArtyRounds.sqf</ref>
+
+This approach is similar to how CAS ammo is grabbed<ref>https://github.com/ALiVEOS/ALiVE.OS/blob/14558c88380717da00f3d2ed91ac0158603c70d1/addons/sup_combatsupport/scripts/NEO_radio/functions/ui/cas/fn_casTaskLbSelChanged.sqf#L86</ref>.
+
+== Adjusting Artillery Ammo (Modules) ==
+Ammo allocated to assets can be modified using the following:
+
+<code>
+[["MAG_CLASSNAME1", ROUND_COUNT, "DISPLAY_NAME"],...,["MAG_CLASSNAME", ROUND_COUNT, "DISPLAY_NAME"]]
+</code>
+
+MAG_CLASSNAME: string, case sensitive. Classname of magazine (ammo) to be adjusted. To find classname, use getArtilleryAmmo on the unit or look at config to find magazine classnames. Be sure to enclose the classname in quotes.
+
+ROUND_COUNT: number. Number of rounds for this specific magazine. Minimum number is 0.
+
+DISPLAY_NAME: optional, string. Text to identify the ammo in the CS tablet. Defaults to the displayName of the magazine. Be sure to enclose the display name in quotes.
+
+Order of individual magazines does not matter.
+
+=== Adjusting Rounds Example ===
+Assume we want to modify the ammo for <code>B_MBT_01_arty_F</code>.
+
+Its [https://community.bistudio.com/wiki/Arma_3_CfgVehicles_WEST artillery magazine classnames] are
+<pre>
+32Rnd_155mm_Mo_shells
+4Rnd_155mm_Mo_guided
+6Rnd_155mm_Mo_mine
+2Rnd_155mm_Mo_Cluster
+6Rnd_155mm_Mo_smoke
+2Rnd_155mm_Mo_LG
+6Rnd_155mm_Mo_AT_mine
+</pre>
+
+Say we want SMOKE to have 60 rounds and AT MINES to not be available; all other rounds can stay at 30 rounds.
+
+We can do so with the following
+<pre>
+[["6Rnd_155mm_Mo_smoke",60],["6Rnd_155mm_Mo_AT_mine",0]]
+</pre>
+
+or
+
+<pre>
+[["6Rnd_155mm_Mo_AT_mine",0],["6Rnd_155mm_Mo_smoke",60]]
+</pre>
+
+as the order of the individual magazines do not matter.
+=== Display Name Example ===
+
+Say we want the HE shells, <code>32Rnd_155mm_Mo_shells</code> to display as <code>HELLO WORLD</code>.
+
+We can do so with the following,
+<pre>
+[["32Rnd_155mm_Mo_shells",999,"HELLO WORLD"]]
+</pre>
+
+== Adjusting Artillery Ammo (Non-module) ==
+Setting ammo for artillery assets synced directly to the CS module is done through setVariable. The format used is the same as when a [https://github.com/the-star/ALiVE.OS/wiki/Artillery-Ammo-Revamp#Adjusting_Artillery_Ammo_Modules module] is used.
+
+=== Example ===
+Assume we want to modify the ammo for <code>B_MBT_01_arty_F</code>. We want to have 60 rounds for SMOKE and 0 for AT MINE; the rest can stay at 30 rounds.
+
+In the init box of the asset, put in the following:
+<pre>
+this setVariable ["CS_TYPE", "ARTY"];
+this setVariable ["CS_ARTILLERY_AMMO", [["6Rnd_155mm_Mo_smoke",60],["6Rnd_155mm_Mo_AT_mine",0]]];
+</pre>
+
+== Changes ==
+Ordnance types (HE, SMOKE, etc) have been removed from the artillery modules. In their place is a single box to list available ammo. By default, the artillery gets 30 rounds of each ammo.
+
+== Notes ==
+<references />

@@ -1,7 +1,6 @@
 # Goal
-# Round Count for Arty Module
-
-By default, the round count of each ordnance is 30 rounds. To adjust the number of rounds, you'll need to modify the <code>Artillery Ammo</code> parameter in the module using [magazine classnames](#get_magazine_classnames).
+# Adjusting Round Count
+By default, the round count of each ordnance is 30 rounds. To adjust the number of rounds, you'll need the asset's [magazine classnames](#get_magazine_classnames).
 
 Let's use the M4 Scorcher. We will want SMOKE to have 60 rounds and AT MINES to be be disabled; all other rounds will have 30 rounds each. This can be done using the following:
 <pre>
@@ -15,7 +14,19 @@ The order of the rounds does not matter. So the following will have the same eff
 
 Note, put the magazine classname between quotes.
 
-# Round Count for Synced Unit
+## For artillery module
+Put the round count information into the <code>Artillery Ammo</code> parameter in the artillery module.
+
+## For synced unit
+You'll need to use setVariable to store the round count information to the vehicle.
+
+For example,
+<pre>
+this setVariable ["CS_TYPE", "ARTY"];
+this setVariable ["CS_ARTILLERY_AMMO", [["6Rnd_155mm_Mo_AT_mine",0],["6Rnd_155mm_Mo_smoke",60]]];
+</pre>
+
+This is similar to how the CALLSIGN of an asset is set.
 
 # Changing Ammo Display Name
 By default, the [displayName](https://community.bistudio.com/wiki/CfgMagazines_Config_Reference#displayName.3D.22.22) of the ordnance is shown in the player tablet for that ordnance.

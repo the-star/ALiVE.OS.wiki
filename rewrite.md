@@ -28,7 +28,9 @@ Let's say you want the SMOKE rounds for the M4 Scorcher to display as "LIKE A NI
 [["6Rnd_155mm_Mo_smoke",60,"LIKE A NINJA"],["6Rnd_155mm_Mo_AT_mine",0]]
 </pre>
 
-Note, the display name of AT MINE will be unchanged. Using this, you can emulate the old ordnance types of HE, SMOKE, SADRAM, etc.
+Note, the display name of AT MINE will be unchanged.
+
+You can use this to emulate the old ordnance types: HE, SMOKE, SADRAM, etc.
 
 <a name="roundcount_module"></a>
 # Setting Round Count in Artillery Module

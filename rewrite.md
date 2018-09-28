@@ -34,6 +34,8 @@ Note, the display name of AT MINE will be unchanged. Using this, you can emulate
 # Setting Round Count in Artillery Module
 Put the ordnance information into the <code>Artillery Ammo</code> parameter in the artillery module.
 
+<TODO NEED A SCREENSHOT OF MODULE HERE>
+
 <a name="roundcount_synced"></a>
 # Setting Round Count for synced unit
 You'll need to set <code>"CS_ARTILLERY_AMMO"</code> to store the ordnance information to the asset.

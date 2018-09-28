@@ -20,7 +20,7 @@ Even if you only change one ordnance, the ordnance information is enclosed in br
 [["6Rnd_155mm_Mo_smoke",60]]
 </pre>
 
-## Changing ammo display name
+## Changing ordnance display name
 By default, the [displayName](https://community.bistudio.com/wiki/CfgMagazines_Config_Reference#displayName.3D.22.22) of the ordnance is shown in the player tablet for that ordnance.
 
 Let's say you want the SMOKE rounds for the M4 Scorcher to display as "LIKE A NINJA"

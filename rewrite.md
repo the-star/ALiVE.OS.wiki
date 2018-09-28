@@ -18,7 +18,7 @@ Note, put the magazine classname between quotes.
 Put the round count information into the <code>Artillery Ammo</code> parameter in the artillery module.
 
 ## For synced unit
-You'll need to use setVariable to store the round count information to the vehicle.
+You'll need to set <code>"CS_ARTILLERY_AMMO"</code> to store the round count information to the vehicle.
 
 For example,
 <pre>

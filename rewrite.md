@@ -1,7 +1,7 @@
 # Goal
 # Round Count for Arty Module
 
-By default, the round count of each ordnance is 30 rounds. To adjust number of rounds, you'll need the [magazine class name of each ordnance](#get_magazine_classnames).
+By default, the round count of each ordnance is 30 rounds. To adjust the number of rounds, you'll need to modify the <code>Artillery Ammo</code> parameter in the module using [magazine classnames](#get_magazine_classnames).
 
 Let's use the M4 Scorcher. We will want SMOKE to have 60 rounds and AT MINES to be be disabled; all other rounds will have 30 rounds each. This can be done using the following:
 <pre>
@@ -13,7 +13,7 @@ The order of the rounds does not matter. So the following will have the same eff
 [["6Rnd_155mm_Mo_AT_mine",0],["6Rnd_155mm_Mo_smoke",60]]
 </pre>
 
-Note, put the magazine classnames between quotes.
+Note, put the magazine classname between quotes.
 
 # Round Count for Synced Unit
 

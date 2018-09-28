@@ -1,23 +1,41 @@
 # Goal
-# Adjusting Round Count
-By default, the round count of each ordnance is 30 rounds. To adjust the number of rounds, you'll need the asset's [magazine classnames](#get_magazine_classnames).
+# Round Count Information
+By default, the round count of each ordnance is 30 rounds. To adjust the number of rounds, you'll need the asset's [magazine classnames](#get_magazine_classnames). The round count information is the same for [artillery module](#roundcount_module) and [synced units](#roundcount_synced).
 
-Let's use the M4 Scorcher. We will want SMOKE to have 60 rounds and AT MINES to be be disabled; all other rounds will have 30 rounds each. This can be done using the following:
+Let's use the M4 Scorcher. We will want SMOKE to have 60 rounds and AT MINES to be be disabled; all other rounds will have 30 rounds each. The round count information will be:
 <pre>
 [["6Rnd_155mm_Mo_smoke",60],["6Rnd_155mm_Mo_AT_mine",0]]
 </pre>
 
-The order of the rounds does not matter. So the following will have the same effect:
+The order of the rounds does not matter. So the following round count information will have the same effect
 <pre>
 [["6Rnd_155mm_Mo_AT_mine",0],["6Rnd_155mm_Mo_smoke",60]]
 </pre>
 
 Note, put the magazine classname between quotes.
 
-## For artillery module
+## Single round count
+Even if you only set one round, the round count information is enclosed in braces
+<pre>
+[["6Rnd_155mm_Mo_smoke",60]]
+</pre>
+
+## Changing ammo display name
+By default, the [displayName](https://community.bistudio.com/wiki/CfgMagazines_Config_Reference#displayName.3D.22.22) of the ordnance is shown in the player tablet for that ordnance.
+
+Let's say you want the SMOKE rounds for the M4 Scorcher to display as "LIKE A NINJA":
+<pre>
+[["6Rnd_155mm_Mo_smoke",60,"LIKE A NINJA"],["6Rnd_155mm_Mo_AT_mine",0]]
+</pre>
+
+Note, the display name of AT MINE will be unchanged. Using this, you can emulate the old ordnance types of HE, SMOKE, SADRAM, etc.
+
+<a name="roundcount_module"></a>
+# Setting Round Count in Artillery Module
 Put the round count information into the <code>Artillery Ammo</code> parameter in the artillery module.
 
-## For synced unit
+<a name="roundcount_synced"></a>
+# Setting Round Count for synced unit
 You'll need to set <code>"CS_ARTILLERY_AMMO"</code> to store the round count information to the vehicle.
 
 For example,
@@ -27,16 +45,6 @@ this setVariable ["CS_ARTILLERY_AMMO", [["6Rnd_155mm_Mo_AT_mine",0],["6Rnd_155mm
 </pre>
 
 This is similar to how the CALLSIGN of an asset is set.
-
-# Changing Ammo Display Name
-By default, the [displayName](https://community.bistudio.com/wiki/CfgMagazines_Config_Reference#displayName.3D.22.22) of the ordnance is shown in the player tablet for that ordnance.
-
-Let's say you want the SMOKE rounds for the M4 Scorcher to display as "LIKE A NINJA":
-<pre>
-[["6Rnd_155mm_Mo_smoke",60,"LIKE A NINJA"],["6Rnd_155mm_Mo_AT_mine",0]]
-</pre>
-
-Note, the display name of AT MINE will be unchanged. Using this, you can emulate the old ordnance types of HE, SMOKE, SADRAM, etc.
 
 # Code Snippets
 <a name="get_magazine_classnames"></a>

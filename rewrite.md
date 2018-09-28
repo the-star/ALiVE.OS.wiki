@@ -13,7 +13,7 @@ The order of the rounds does not matter. So the following will have the same eff
 [["6Rnd_155mm_Mo_AT_mine",0],["6Rnd_155mm_Mo_smoke",60]]
 </pre>
 
-Note how the display name of AT MINES will be unchanged. Be sure to put your text between quotes.
+Note, put the magazine classnames between quotes.
 
 # Modifying Ammo of Synced Unit
 
@@ -36,4 +36,4 @@ _ammo = getArtilleryAmmo [_veh];
 copyToClipboard str(_ammo);
 </pre>
 
-Now, you can paste <code>(Ctrl + V)</code> the data into a text file for easy editing.
+Now, you can paste <code>Ctrl + V</code> the data into a text file for easy editing.

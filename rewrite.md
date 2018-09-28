@@ -23,7 +23,7 @@ Even if you only change one ordnance, the ordnance information is enclosed in br
 ## Changing ammo display name
 By default, the [displayName](https://community.bistudio.com/wiki/CfgMagazines_Config_Reference#displayName.3D.22.22) of the ordnance is shown in the player tablet for that ordnance.
 
-Let's say you want the SMOKE rounds for the M4 Scorcher to display as "LIKE A NINJA":
+Let's say you want the SMOKE rounds for the M4 Scorcher to display as "LIKE A NINJA"
 <pre>
 [["6Rnd_155mm_Mo_smoke",60,"LIKE A NINJA"],["6Rnd_155mm_Mo_AT_mine",0]]
 </pre>
@@ -52,7 +52,7 @@ This is similar to how the CALLSIGN of an asset is set.
 You can find the classnames ingame or by consulting online documentation. I suggest using the ingame method as it's more straightforward.
 
 ### Ingame
-Have your cursor pointed at the artillery vehicle and run the following in the admin debug console:
+Have your cursor pointed at the artillery vehicle and run the following in the admin debug console
 <pre>
 _veh = cursorTarget;
 _ammo = getArtilleryAmmo [_veh];
@@ -64,7 +64,7 @@ Now, you can paste <code>Ctrl + V</code> the data into a text file for easy edit
 ### Online documentation
 For vanilla units, consult [CfgVehicles WEST](https://community.bistudio.com/wiki/Arma_3_CfgVehicles_WEST), [CfgVehicles EAST](https://community.bistudio.com/wiki/Arma_3_CfgVehicles_EAST), and [CfgVehicles GUER](https://community.bistudio.com/wiki/Arma_3_CfgVehicles_GUER).
 
-The magazines for the M4 Scorcher are:
+The magazines for the M4 Scorcher are
 <pre>
 1x 32Rnd_155mm_Mo_shells
 1x 4Rnd_155mm_Mo_guided
@@ -78,7 +78,7 @@ The magazines for the M4 Scorcher are:
 1x SmokeLauncherMag
 </pre>
 
-You only need to be concerned with artillery ordnance. Also, the magazine counts 1x, 2x, etc are unneeded:
+You only need to be concerned with artillery ordnance. Also, the magazine counts 1x, 2x, etc are unneeded
 <pre>
 32Rnd_155mm_Mo_shells
 4Rnd_155mm_Mo_guided

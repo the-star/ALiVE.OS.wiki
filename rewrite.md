@@ -1,5 +1,5 @@
 # Goal
-# Modifying Ammo Count of Arty Module
+# Ammo Count for Arty Module
 
 By default, the round count of each ordnance is 30 rounds. To adjust number of rounds, you'll need the magazine class name of each ordnance.
 
@@ -15,7 +15,7 @@ The order of the rounds does not matter. So the following will have the same eff
 
 Note, put the magazine classnames between quotes.
 
-# Modifying Ammo of Synced Unit
+# Ammo Count for Synced Unit
 
 # Changing Ammo Display Name
 By default, the [displayName](https://community.bistudio.com/wiki/CfgMagazines_Config_Reference#displayName.3D.22.22) of the ordnance is shown in the player tablet for that ordnance.

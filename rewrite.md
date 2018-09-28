@@ -39,7 +39,7 @@ Put the ordnance information into the <code>Artillery Ammo</code> parameter in t
 <TODO NEED A SCREENSHOT OF MODULE HERE>
 
 <a name="roundcount_synced"></a>
-# Setting Round Count for synced unit
+# Setting Round Count for Synced Unit
 You'll need to set <code>"CS_ARTILLERY_AMMO"</code> to store the ordnance information to the asset.
 
 For example,

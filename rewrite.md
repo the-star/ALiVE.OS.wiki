@@ -1,21 +1,21 @@
 # Goal
-# Round Count Information
-By default, the round count of each ordnance is 30 rounds. To adjust the number of rounds, you'll need the asset's [magazine classnames](#get_magazine_classnames). The round count information is the same for [artillery module](#roundcount_module) and [synced units](#roundcount_synced).
+# Ordnance Information
+By default, the round count of each ordnance is 30 rounds. To adjust the number of rounds, you'll need the asset's [magazine classnames](#get_magazine_classnames). The ordnance information is the same for [artillery module](#roundcount_module) and [synced units](#roundcount_synced).
 
-Let's use the M4 Scorcher. We will want SMOKE to have 60 rounds and AT MINES to be be disabled; all other rounds will have 30 rounds each. The round count information will be:
+Let's use the M4 Scorcher. We will want SMOKE to have 60 rounds and AT MINES to be be disabled; all other ordnance will have 30 rounds each. The ordnance information will be:
 <pre>
 [["6Rnd_155mm_Mo_smoke",60],["6Rnd_155mm_Mo_AT_mine",0]]
 </pre>
 
-The order of the rounds does not matter. So the following round count information will have the same effect
+The order of the ordnance does not matter. So the following ordnance information will have the same effect
 <pre>
 [["6Rnd_155mm_Mo_AT_mine",0],["6Rnd_155mm_Mo_smoke",60]]
 </pre>
 
 Note, put the magazine classname between quotes.
 
-## Single round count
-Even if you only set one round, the round count information is enclosed in braces
+## Single ordnance
+Even if you only change one ordnance, the ordnance information is enclosed in braces
 <pre>
 [["6Rnd_155mm_Mo_smoke",60]]
 </pre>
@@ -32,11 +32,11 @@ Note, the display name of AT MINE will be unchanged. Using this, you can emulate
 
 <a name="roundcount_module"></a>
 # Setting Round Count in Artillery Module
-Put the round count information into the <code>Artillery Ammo</code> parameter in the artillery module.
+Put the ordnance information into the <code>Artillery Ammo</code> parameter in the artillery module.
 
 <a name="roundcount_synced"></a>
 # Setting Round Count for synced unit
-You'll need to set <code>"CS_ARTILLERY_AMMO"</code> to store the round count information to the vehicle.
+You'll need to set <code>"CS_ARTILLERY_AMMO"</code> to store the ordnance information to the asset.
 
 For example,
 <pre>

@@ -91,4 +91,32 @@ You only need to be concerned with artillery ordnance. Also, the magazine counts
 6Rnd_155mm_Mo_smoke
 2Rnd_155mm_Mo_LG
 6Rnd_155mm_Mo_AT_mine
-</pr>
+</pre>
+
+<a name="get_battery_roundcount"></a>
+## Grabbing battery round count
+To get the number of rounds remaining for the battery, use the following code with your cursor pointed at an artillery asset.
+<pre>
+_battery = leader cursorTarget;
+_roundcount = _battery getVariable ["CS_ArtyOrdnanceRoundcount", []];
+hint format ["%1: %2", _battery, _roundcount];
+</pre>
+
+The format for roundcount is the same as getArtilleryAmmo for the asset.
+
+An example roundcount for the M4 Scorcher is
+<pre>
+[0,30,60,90,999,2,5]
+</pre>
+
+which correlates to
+
+|Magazine class|Roundcount|
+|-|-|
+|32Rnd_155mm_Mo_shells|0|
+|4Rnd_155mm_Mo_guided|30|
+|6Rnd_155mm_Mo_mine|60|
+|2Rnd_155mm_Mo_Cluster|90|
+|6Rnd_155mm_Mo_smoke|999|
+|2Rnd_155mm_Mo_LG|2|
+|6Rnd_155mm_Mo_AT_mine|5|

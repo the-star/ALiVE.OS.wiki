@@ -2,7 +2,7 @@
 # Ordnance Information
 By default, the round count of each ordnance is 30 rounds. To adjust the number of rounds, you'll need the asset's [magazine classnames](#get_magazine_classnames). The ordnance information is the same for [artillery module](#roundcount_module) and [synced units](#roundcount_synced).
 
-Let's use the M4 Scorcher. We will want SMOKE to have 60 rounds and AT MINES to be be disabled; all other ordnance will have 30 rounds each. The ordnance information will be:
+Let's use the M4 Scorcher. We want SMOKE to have 60 rounds and AT MINES to be be disabled; all other ordnance will have 30 rounds each. The ordnance information will be:
 <pre>
 [["6Rnd_155mm_Mo_smoke",60],["6Rnd_155mm_Mo_AT_mine",0]]
 </pre>

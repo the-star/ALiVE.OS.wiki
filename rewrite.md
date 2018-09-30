@@ -15,7 +15,7 @@ The order of the ordnance does not matter. So the following ordnance information
 Note, put the magazine classname between quotes.
 
 ## Single ordnance
-Even if you only change one ordnance, the ordnance information is enclosed in braces
+Even if you only want to change one ordnance, the ordnance information must be enclosed in braces
 <pre>
 [["6Rnd_155mm_Mo_smoke",60]]
 </pre>

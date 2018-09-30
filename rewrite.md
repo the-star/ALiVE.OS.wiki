@@ -56,7 +56,7 @@ This is similar to how the CALLSIGN of an asset is set.
 You can find the classnames ingame or by consulting online documentation. I suggest using the ingame method as it's more straightforward.
 
 ### Ingame
-Have your cursor pointed at the artillery vehicle and run the following in the admin debug console
+Have your cursor pointed at the artillery asset and run the following in the admin debug console
 <pre>
 _veh = cursorTarget;
 _ammo = getArtilleryAmmo [_veh];

@@ -111,7 +111,7 @@ An example roundcount for the M4 Scorcher is
 
 which correlates to
 
-|Magazine class|Roundcount|
+|Magazine classname|Roundcount|
 |-|-|
 |32Rnd_155mm_Mo_shells|0|
 |4Rnd_155mm_Mo_guided|30|

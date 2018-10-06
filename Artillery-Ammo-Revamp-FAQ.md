@@ -1,5 +1,5 @@
 ## Backwards compatible?
-Yes, however round count will default to 30 rounds for each ordnance. Look [here](https://github.com/the-star/ALiVE.OS/wiki/Artillery-Ammo-Revamp#setting-battery-roundcount-ingame) to adjust round count while ingame.
+Yes, however round count will default to 30 rounds for each ordnance. Look [here](https://github.com/the-star/ALiVE.OS/wiki/Artillery-Ammo-Revamp#setting-battery-round-count-ingame) to adjust round count while ingame.
 
 ## Modded asset X will not pack/unpack mortar?
 Detection of mortar asset was not modified; only the artillery ammo code was modified. Potentially a feature for another project.

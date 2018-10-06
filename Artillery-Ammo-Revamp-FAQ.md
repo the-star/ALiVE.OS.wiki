@@ -1,0 +1,16 @@
+## Backwards compatible?
+Yes, however round count will default to 30 rounds for each ordnance. Look [here](https://github.com/the-star/ALiVE.OS/wiki/Artillery-Ammo-Revamp#setting-battery-roundcount-ingame) to adjust round count while ingame.
+
+## Modded asset X will not pack/unpack mortar?
+Detection of mortar asset was not modified; only the artillery ammo code was modified. Potentially a feature for another project.
+
+## Modded asset X will not move?
+Detection of mobile artillery asset was not modified; only the artillery ammo code was modified. Potentially a feature for another project.
+
+## Artillery asset Will not shoot?
+Probably a BI issue; sometimes some/all of the artillery assets in a battery will not shoot.
+
+## Bring back the old ordnance types
+Mission makers can set the [display name](https://github.com/the-star/ALiVE.OS/wiki/Artillery-Ammo-Revamp#changing-ordnance-display-name) of the artillery ordnance to show the old names in the CS tablet.
+
+The core aim of this project is to remove the old ordnance type code to make it more mod-friendly. So code-wise, they will not be brought back.

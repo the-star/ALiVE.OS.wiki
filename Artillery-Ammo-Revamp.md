@@ -3,7 +3,7 @@ This project aims to allow for better mod support of artillery assets in ALiVE: 
 
 <a name="ordnance_info"></a>
 # Ordnance Information
-By default, the round count of each ordnance is 30 rounds. To adjust the number of rounds, you'll need the asset's [magazine classnames](#get_magazine_classnames). This ordnance information is used in the [artillery module](#roundcount_module) and [synced artillery units](#roundcount_synced).
+By default, the round count of each ordnance is 30 rounds. To adjust the number of rounds, you'll need the asset's [magazine classnames](#get_magazine_classnames).
 
 Let's use the M4 Scorcher. We want SMOKE to have 60 rounds and AT MINES to be be disabled; all other ordnance will have 30 rounds each. The ordnance information will be:
 <pre>
@@ -36,13 +36,13 @@ Note, the display name of AT MINE will be unchanged.
 You can use this to emulate the old ordnance types: HE, SMOKE, SADRAM, etc.
 
 <a name="roundcount_module"></a>
-# Setting Round Count in Artillery Module
+# Setting Ordnance Info in Artillery Module
 Put the [ordnance information](#ordnance_info) into the <code>Artillery Ammo</code> parameter in the artillery module.
 
 [[images/arty_module.jpg]]
 
 <a name="roundcount_synced"></a>
-# Setting Round Count for Synced Unit
+# Setting Ordnance Info for Synced Unit
 You'll need to set <code>"CS_ARTILLERY_AMMO"</code> to store the [ordnance information](#ordnance_info) to the asset.
 
 For example,
@@ -127,7 +127,7 @@ which correlates to
 |6Rnd_155mm_Mo_AT_mine|5|
 
 <a name="set_battery_roundcount_ingame"></a>
-## Setting battery roundcount (ingame)
+## Setting battery round count (ingame)
 If the artillery asset has already been spawned, you can still modify their roundcount. 
 
 Using the M4 Scorcher as an example, use the following code with your cursor pointed at it

@@ -124,3 +124,30 @@ which correlates to
 |6Rnd_155mm_Mo_smoke|999|
 |2Rnd_155mm_Mo_LG|2|
 |6Rnd_155mm_Mo_AT_mine|5|
+
+<a name="set_battery_roundcount_ingame"></a>
+## Setting battery roundcount (ingame)
+If the artillery asset has already been spawned, you can still modify their roundcount. 
+
+Using the M4 Scorcher as an example, use the following code with your cursor pointed at it
+<pre>
+_roundcount = [100,30,60,90,99,0,5];
+_battery = leader cursorTarget;
+_battery setVariable ["CS_ArtyOrdnanceRoundcount", _roundcount, true];
+</pre>
+
+Note the <code>true</code> in setVariable, this is important as this updated information needs to be broadcasted to all clients and the server.
+
+So, in the example above, <code>_roundcount</code> translates to
+
+|Magazine classname|Roundcount|
+|-|-|
+|32Rnd_155mm_Mo_shells|100|
+|4Rnd_155mm_Mo_guided|30|
+|6Rnd_155mm_Mo_mine|60|
+|2Rnd_155mm_Mo_Cluster|90|
+|6Rnd_155mm_Mo_smoke|99|
+|2Rnd_155mm_Mo_LG|0|
+|6Rnd_155mm_Mo_AT_mine|5|
+
+Note, you must enter a round count for each ordnance unlike ordnance information; there is no default round count here.

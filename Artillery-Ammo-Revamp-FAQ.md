@@ -4,7 +4,7 @@ Yes, however round count will default to 30 rounds for each ordnance. Look [here
 ## Modded asset X will not pack/unpack mortar?
 Detection of mortar asset was not modified; only the artillery ammo code was modified. Potentially a feature for another project.
 
-## Modded asset X will not move?
+## Modded asset X will not move if out of range?
 Detection of mobile artillery asset was not modified; only the artillery ammo code was modified. Potentially a feature for another project.
 
 ## Artillery asset will not shoot?

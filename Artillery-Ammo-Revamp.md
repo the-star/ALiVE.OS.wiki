@@ -1,4 +1,6 @@
 # Goal
+
+<a name="ordnance_info"></a>
 # Ordnance Information
 By default, the round count of each ordnance is 30 rounds. To adjust the number of rounds, you'll need the asset's [magazine classnames](#get_magazine_classnames). The ordnance information is the same for [artillery module](#roundcount_module) and [synced units](#roundcount_synced).
 
@@ -34,13 +36,13 @@ You can use this to emulate the old ordnance types: HE, SMOKE, SADRAM, etc.
 
 <a name="roundcount_module"></a>
 # Setting Round Count in Artillery Module
-Put the ordnance information into the <code>Artillery Ammo</code> parameter in the artillery module.
+Put the [ordnance information](#ordnance_info) into the <code>Artillery Ammo</code> parameter in the artillery module.
 
 [[images/arty_module.jpg]]
 
 <a name="roundcount_synced"></a>
 # Setting Round Count for Synced Unit
-You'll need to set <code>"CS_ARTILLERY_AMMO"</code> to store the ordnance information to the asset.
+You'll need to set <code>"CS_ARTILLERY_AMMO"</code> to store the [ordnance information](#ordnance_info) to the asset.
 
 For example,
 <pre>

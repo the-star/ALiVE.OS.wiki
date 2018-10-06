@@ -3,7 +3,7 @@ This project aims to allow for better mod support of artillery assets in ALiVE: 
 
 <a name="ordnance_info"></a>
 # Ordnance Information
-By default, the round count of each ordnance is 30 rounds. To adjust the number of rounds, you'll need the asset's [magazine classnames](#get_magazine_classnames). The ordnance information is the same for [artillery module](#roundcount_module) and [synced units](#roundcount_synced).
+By default, the round count of each ordnance is 30 rounds. To adjust the number of rounds, you'll need the asset's [magazine classnames](#get_magazine_classnames). This ordnance information is used in the [artillery module](#roundcount_module) and [synced artillery units](#roundcount_synced).
 
 Let's use the M4 Scorcher. We want SMOKE to have 60 rounds and AT MINES to be be disabled; all other ordnance will have 30 rounds each. The ordnance information will be:
 <pre>

@@ -102,7 +102,7 @@ You only need to be concerned with artillery ordnance. Also, the magazine counts
 
 <a name="get_battery_roundcount"></a>
 ## Grabbing battery round count
-To get the number of rounds remaining for the battery, use the following code with your cursor pointed at an artillery asset.
+To get the number of rounds remaining for the battery, use the following code with your cursor pointed at the artillery asset.
 <pre>
 _battery = leader cursorTarget;
 _roundcount = _battery getVariable ["CS_ArtyOrdnanceRoundcount", []];

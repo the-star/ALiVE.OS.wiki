@@ -70,7 +70,7 @@ copyToClipboard str(_ammo);
 
 Now, you can paste <code>Ctrl + V</code> the data into a text file for easy editing.
 
-Note, for mortar assets make sure to look at the mortar itself.
+Note, make sure to point at the vehicle/static object and not the man.
 
 ### Online documentation
 For vanilla units, consult [CfgVehicles WEST](https://community.bistudio.com/wiki/Arma_3_CfgVehicles_WEST), [CfgVehicles EAST](https://community.bistudio.com/wiki/Arma_3_CfgVehicles_EAST), and [CfgVehicles GUER](https://community.bistudio.com/wiki/Arma_3_CfgVehicles_GUER).

@@ -1,5 +1,5 @@
 # Goal
-This project aims to allow for better mod support of artillery assets in ALiVE: specifically how ammo is retrieved. This project will use [getArtilleryAmmo](https://community.bistudio.com/wiki/getArtilleryAmmo) and get rid of the strict [ordnance type mapping](https://github.com/ALiVEOS/ALiVE.OS/blob/master/addons/x_lib/functions/config/fnc_getArtyRounds.sqf).
+This project aims to allow for better mod support of artillery assets in ALiVE: specifically how ammo is retrieved. This project will use [getArtilleryAmmo](https://community.bistudio.com/wiki/getArtilleryAmmo) and removes the strict [ordnance type mapping](https://github.com/ALiVEOS/ALiVE.OS/blob/master/addons/x_lib/functions/config/fnc_getArtyRounds.sqf).
 
 This approach is similar to [how CAS ammo is grabbed](https://github.com/ALiVEOS/ALiVE.OS/blob/master/addons/sup_combatsupport/scripts/NEO_radio/functions/ui/cas/fn_casTaskLbSelChanged.sqf#L83-L88).
 

@@ -14,7 +14,7 @@ The order of the ordnance does not matter. So the following ordnance information
 [["6Rnd_155mm_Mo_AT_mine",0],["6Rnd_155mm_Mo_smoke",60]]
 </pre>
 
-Note, put the magazine classname between quotes.
+Note, put the magazine classname between quotes. Also, the magazine classname is case-sensitive.
 
 ## Single ordnance
 Even if you only want to change one ordnance, the ordnance information must be enclosed in braces

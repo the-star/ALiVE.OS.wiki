@@ -1,5 +1,5 @@
 # Goal
-This project aims to allow for better mod support of artillery assets in ALiVE: specifically how artillery ammo is retrieved.
+This project aims to allow for better mod support of artillery assets in ALiVE. Specifically how artillery ammo is retrieved.
 
 <a name="ordnance_info"></a>
 # Ordnance Information

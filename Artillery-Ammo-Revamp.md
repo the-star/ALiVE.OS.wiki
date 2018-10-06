@@ -155,6 +155,8 @@ So, in the example above, <code>_roundcount</code> translates to
 
 Note, you must enter a round count for each ordnance unlike ordnance information; there is no default round count here.
 
+The format is the same as getArtilleyAmmo and discussed more in [getting round count](#get_battery_roundcount).
+
 # Technical Details
 This project uses [getArtilleryAmmo](https://community.bistudio.com/wiki/getArtilleryAmmo) and removes the strict [ordnance type mapping](https://github.com/ALiVEOS/ALiVE.OS/blob/master/addons/x_lib/functions/config/fnc_getArtyRounds.sqf).
 

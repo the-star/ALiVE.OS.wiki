@@ -63,12 +63,14 @@ You can find the classnames ingame or by consulting online documentation. I sugg
 ### Ingame
 Have your cursor pointed at the artillery asset and run the following in the admin debug console
 <pre>
-_veh = cursorTarget;
+_veh = vehicle cursorTarget;
 _ammo = getArtilleryAmmo [_veh];
 copyToClipboard str(_ammo);
 </pre>
 
 Now, you can paste <code>Ctrl + V</code> the data into a text file for easy editing.
+
+Note, for mortar assets make sure to look at the mortar itself.
 
 ### Online documentation
 For vanilla units, consult [CfgVehicles WEST](https://community.bistudio.com/wiki/Arma_3_CfgVehicles_WEST), [CfgVehicles EAST](https://community.bistudio.com/wiki/Arma_3_CfgVehicles_EAST), and [CfgVehicles GUER](https://community.bistudio.com/wiki/Arma_3_CfgVehicles_GUER).

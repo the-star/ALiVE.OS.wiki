@@ -36,7 +36,7 @@ You can use this to emulate the old ordnance types: HE, SMOKE, SADRAM, etc.
 # Setting Round Count in Artillery Module
 Put the ordnance information into the <code>Artillery Ammo</code> parameter in the artillery module.
 
-<TODO NEED A SCREENSHOT OF MODULE HERE>
+[[images/arty_module.jpg]]
 
 <a name="roundcount_synced"></a>
 # Setting Round Count for Synced Unit
@@ -49,6 +49,8 @@ this setVariable ["CS_ARTILLERY_AMMO", [["6Rnd_155mm_Mo_AT_mine",0],["6Rnd_155mm
 </pre>
 
 This is similar to how the CALLSIGN of an asset is set.
+
+[[images/arty_sync.jpg]]
 
 # Code Snippets
 <a name="get_magazine_classnames"></a>

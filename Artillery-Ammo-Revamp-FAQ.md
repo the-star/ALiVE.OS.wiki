@@ -7,8 +7,8 @@ Detection of mortar asset was not modified; only the artillery ammo code was mod
 ## Modded asset X will not move?
 Detection of mobile artillery asset was not modified; only the artillery ammo code was modified. Potentially a feature for another project.
 
-## Artillery asset Will not shoot?
-Probably a BI issue; sometimes some/all of the artillery assets in a battery will not shoot.
+## Artillery asset will not shoot?
+Probably a BI issue as this has been observed with vanilla ALiVE. Sometimes some/all of the artillery assets in a battery will not shoot.
 
 ## Bring back the old ordnance types
 Mission makers can set the [display name](https://github.com/the-star/ALiVE.OS/wiki/Artillery-Ammo-Revamp#changing-ordnance-display-name) of the artillery ordnance to show the old names in the CS tablet.

@@ -1,4 +1,4 @@
-## Have you observed the following
+## Expected behavior
 1. Ordnance shows up on CS tablet
 1. CS artillery module no longer shows ordnance types (HE, SMOKE, ILLUM, etc)
 1. Mission maker can change round count for CS artillery module and synced assets

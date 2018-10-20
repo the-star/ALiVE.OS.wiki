@@ -24,4 +24,5 @@
 
 ## Misc
 1. What assets did you try when answering the questions above?
+1. Did you encounter any script/UI errors?
 1. Anything else?

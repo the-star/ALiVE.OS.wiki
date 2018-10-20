@@ -5,6 +5,9 @@ Remove the strict [ordnance type mapping](https://github.com/ALiVEOS/ALiVE.OS/bl
 **Status** \
 Public Test
 
+**Misc** \
+[Testing Guidelines](https://github.com/the-star/ALiVE.OS/wiki/Phase-1-Testing)
+
 ## Phase 2 - Artillery Firing
 **Description** \
 Try to make artillery firing more reliable. When given a fire mission, sometimes some/all assets in a battery do not fire.

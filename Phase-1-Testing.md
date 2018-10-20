@@ -15,6 +15,7 @@
 ## Opinions
 1. Was it straightforward to setup the ordnance information?
     1. Did you run into any issues?
+    1. Did you try with both the artillery module and synced units?
 1. How did you find the ordnance classnames?
 1. Do you like being able to change the ordnance display name?
     1. Would you like a way to change the ordnance display name once the asset is spawned (ingame)?

@@ -24,6 +24,6 @@
     1. Was the round count of each ordnance set to 30?
 
 ## Misc
-1. What assets did you try with this fork?
+1. What assets have you tried with this fork?
 1. Did you encounter any script/UI errors?
 1. Anything else?

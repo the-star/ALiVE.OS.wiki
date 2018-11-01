@@ -28,7 +28,7 @@
 1. Order fire mission (any parameter should be fine)
 1. Observe if some assets in battery actually fire
 
-If a battery fails 5 or more times (back to back) to fire at all, try to answer the following questions:
+If battery fails 5 or more times (back to back) to fire at all, try to answer the following questions:
 1. Classname (or display name) of the arty asset used
 1. Classname (or display name) of the ordnance used
 1. Was this asset spawned through the CS arty module or was it a synced unit?

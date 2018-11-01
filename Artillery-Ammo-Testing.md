@@ -26,6 +26,7 @@
 ## Phase 2 Testing
 1. Setup battery through arty module or synced unit
 1. Order fire mission (any parameter should be fine)
+    1. No need to try all ordnance
 1. Observe if some assets in battery actually fire
 
 If battery fails 5 or more times (back to back) to fire at all, try to answer the following questions:

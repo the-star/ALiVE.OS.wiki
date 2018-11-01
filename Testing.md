@@ -12,7 +12,7 @@
     1. Original values = what was set in module/sync
 1. Custom display names were retained on battery respawn
 
-## Opinions
+## Phase 1 Testing
 1. Was it straightforward to setup the ordnance information?
     1. Did you run into any issues?
     1. Did you try with both the artillery module and synced units?
@@ -22,6 +22,16 @@
 1. Each ordnance defaults to 30 rounds, would you like a way to modify the default number?
 1. Did you try loading up an old mission with the old artillery module?
     1. Was the round count of each ordnance set to 30?
+
+## Phase 2 Testing
+1. Did you run into any issue with an arty unit not firing? If so, please elaborate on the following
+    1. Classname (or display name) of the arty asset
+    1. Classname (or display name) of the ordnance used
+    1. Was this asset spawned through the CS arty module or was it a synced unit?
+    1. How many times did you try to issue a fire mission?
+    1. Did you notice if the arty's turret rotated to the front?
+    1. Did you notice if any crew members were outside the arty asset?
+    1. Did this arty asset work with vanilla ALiVE?
 
 ## Misc
 1. What assets have you tried with this fork?

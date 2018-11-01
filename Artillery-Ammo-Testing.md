@@ -23,15 +23,18 @@
 1. Did you try loading up an old mission with the old artillery module?
     1. Was the round count of each ordnance set to 30?
 
-## Phase 2 Testing
-1. Did you run into any issue with an arty unit not firing? If so, please elaborate on the following
-    1. Classname (or display name) of the arty asset
-    1. Classname (or display name) of the ordnance used
-    1. Was this asset spawned through the CS arty module or was it a synced unit?
-    1. How many times did you try to issue a fire mission?
-    1. Did you notice if the arty's turret rotated to the front?
-    1. Did you notice if any crew members were outside the arty asset?
-    1. Did this arty asset work with vanilla ALiVE?
+## Phase 2 Testing Guidelines
+1. Setup battery through arty module or synced unit
+1. Order fire mission (any parameter should be fine)
+1. Observe if some assets in battery actually fire
+
+If a battery fails 5 or more times (back to back) to fire at all, try to answer the following questions:
+1. Classname (or display name) of the arty asset used
+1. Classname (or display name) of the ordnance used
+1. Was this asset spawned through the CS arty module or was it a synced unit?
+1. Did this arty asset fire in vanilla ALiVE?
+1. Did you notice if the arty's turret rotated to the front of the vehicle?
+1. Did you notice if any crew members were outside the arty asset?
 
 ## Misc
 1. What assets have you tried with this fork?

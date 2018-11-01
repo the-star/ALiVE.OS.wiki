@@ -23,7 +23,7 @@
 1. Did you try loading up an old mission with the old artillery module?
     1. Was the round count of each ordnance set to 30?
 
-## Phase 2 Testing Guidelines
+## Phase 2 Testing
 1. Setup battery through arty module or synced unit
 1. Order fire mission (any parameter should be fine)
 1. Observe if some assets in battery actually fire

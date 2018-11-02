@@ -28,12 +28,15 @@
 1. Order fire mission (any parameter should be fine)
     1. No need to try all ordnance
 1. Observe if some assets in battery actually fire
+    1. If there are rounds going downrange, consider it a success and free feel to move onto the next asset
+    1. If the entire battery does not fire, try a few more times
+        1. If still no success, follow the steps below
 
-If battery fails 5 or more times (back to back) to fire at all, try to answer the following questions:
+If the entire battery fails to fire after repeated attempts, try to answer the following questions:
 1. Classname (or display name) of the arty asset used
 1. Classname (or display name) of the ordnance used
 1. Was this asset spawned through the CS arty module or was it a synced unit?
-1. Did this arty asset fire in vanilla ALiVE?
+1. Did this asset fire in vanilla ALiVE/phase 1?
 1. Did you notice if the arty's turret rotated to the front of the vehicle?
 1. Did you notice if any crew members were outside the arty asset?
 
